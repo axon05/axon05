@@ -1,4 +1,4 @@
-# Hey, I'm Felix (`axon05`)
+# Hey, I'm Felix
 
 Building open-source software and tinkering with self-hosted tech from Germany.  
 Focused on software that runs smoothly on real hardware.
