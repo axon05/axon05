@@ -33,5 +33,5 @@ Focused on software that runs smoothly on real hardware.
 
 ### Projects
 
-Check out my pinned repositories below — including **[Axon Launcher](https://github.com/axon05/axon-launcher)** and **[Android TV Devtools](https://github.com/axon05/android-tv-devtools)**[cite: 1].  
+Check out my pinned repositories below — including **[Axon Launcher](https://github.com/axon05/axon-launcher)** and **[Android TV Devtools](https://github.com/axon05/android-tv-devtools)**.  
 Feedback, issues, and pull requests are always welcome.
