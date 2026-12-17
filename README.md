@@ -7,8 +7,8 @@ Focused on software that runs smoothly on real hardware.
 
 ### What I Build
 
-- **Android** — Native apps in Kotlin & Jetpack Compose with a focus on performance, remote-first UX, and zero tracking.
-- **Homelab & Self-Hosting** — Virtualization, containerization, local LLMs, smart home automation, and dual-WAN routing.
+- **Android** — Native apps in Kotlin & Jetpack Compose with a focus on useability.
+- **Homelab & Self-Hosting** — Virtualization, containerization, local LLMs & smart home automation.
 - **Hardware & Prototyping** — ESP32 microcontrollers and functional 3D-printed parts.
 
 ---
